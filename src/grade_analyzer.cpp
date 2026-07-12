@@ -11,10 +11,7 @@ double calculateAverage(double total, int count) {
 if (count <= 0) {
   return 0.0;
  }
- 
- else {
-   return total/double(count);
- }
+  return total/double(count);
 }
 
 char determineLetterGrade(double average) {
@@ -28,16 +25,18 @@ char determineLetterGrade(double average) {
     return 'A';
   }
 
-  if (average >= 80) {
+  else if (average >= 80) {
     return 'B';
   }
-  if (average >= 70) {
+  else if (average >= 70) {
     return 'C';
   }
-  if (average >= 60) {
+  else if (average >= 60) {
     return 'D';
   }
-  else return 'F';
+  else {
+    return 'F';
+  }
 }
 
 bool isPassing(double average) {
